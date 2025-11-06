@@ -1,0 +1,2 @@
+rootProject.name = "sms-auto-sender"
+include(":app")
